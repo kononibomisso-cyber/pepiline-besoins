@@ -1,0 +1,9 @@
+﻿objectif_specifique,statut,justification_chiffree
+Décrire l'accès et les usages numériques,Atteint,"Tables d'accès, d'usages, de connexion et d'aisance avec IC95 ; indicateurs par zone, milieu et branche. Valable pour l'échantillon étudié, sans généralisation."
+Identifier les dimensions des besoins,Atteint,Onze domaines mesurés ; corrélations entre besoins : structure latente non démontrée (KMO = 0.489) ; entre indicateurs de situation : structure en dimensions justifiée (KMO = 0.649).
+"Mesurer le niveau, l'urgence et l'insatisfaction",Atteint,"Niveau, urgence, satisfaction et priorité pour les onze domaines, avec valeurs manquantes déclarées."
+Construire des indicateurs,Atteint,"9 indicateurs standardisés par répondant (0-100) et 5 indicateurs par domaine, dont un indice d'opportunité exploratoire."
+Analyser les facteurs associés,Atteint (analyses réalisées),24 association(s) significative(s) après correction de Benjamini-Hochberg ; modèle linéaire R² ajusté = 0.0538. L'accès antérieur à une formation n'a pas été collecté : variable non évaluable.
+Identifier des familles homogènes de besoins,Partiellement atteint,"2 famille(s) sur l'échantillon principal ; scénarios de sensibilité : k = 2, 3 ; accord entre méthodes dans la table de comparaison."
+"Évaluer la qualité, la stabilité et l'interprétabilité",Partiellement atteint,"Silhouette = 0.45, Jaccard minimal = 0.88, ARI moyen entre moitiés = 0.60, ARI minimal en excluant un groupe = 0.13. Aucune validation externe sur un nouvel échantillon n'est possible avec cette base."
+Formuler des recommandations prudentes,Atteint comme propositions,Table de recommandations dérivée des résultats ; les coûts et l'efficacité des interventions ne sont pas mesurés.

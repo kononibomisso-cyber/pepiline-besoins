@@ -1,0 +1,34 @@
+﻿niveau,n,besoin,niveau_moyen,pct_priorite,IC95_bas,IC95_haut
+Les deux,13,Équipements,2.583,15.385,4.326,42.235
+Les deux,13,Connexion,2.417,30.769,12.68,57.631
+Les deux,13,Compétences,3.308,46.154,23.206,70.857
+Les deux,13,Communication,2.5,15.385,4.326,42.235
+Les deux,13,Clientèle,3.167,46.154,23.206,70.857
+Les deux,13,Commandes,2.769,38.462,17.709,64.478
+Les deux,13,Gestion,1.615,7.692,1.371,33.315
+Les deux,13,Paiements,2.1,23.077,8.179,50.257
+Les deux,13,Information,2.077,23.077,8.179,50.257
+Les deux,13,Sécurité,2.308,15.385,4.326,42.235
+Les deux,13,Livraison,2.692,38.462,17.709,64.478
+Rural,296,Équipements,2.763,30.405,25.444,35.869
+Rural,296,Connexion,2.515,32.095,27.035,37.613
+Rural,296,Compétences,2.693,31.081,26.079,36.568
+Rural,296,Communication,2.69,30.743,25.761,36.219
+Rural,296,Clientèle,2.604,30.405,25.444,35.869
+Rural,296,Commandes,2.302,26.014,21.346,31.296
+Rural,296,Gestion,2.253,23.649,19.165,28.808
+Rural,296,Paiements,2.23,21.959,17.619,27.018
+Rural,296,Information,2.173,22.635,18.236,27.735
+Rural,296,Sécurité,2.456,26.351,21.659,31.65
+Rural,296,Livraison,2.348,24.662,20.097,29.877
+Urbain,1749,Équipements,2.643,30.417,28.306,32.614
+Urbain,1749,Connexion,2.499,31.103,28.977,33.312
+Urbain,1749,Compétences,2.678,35.792,33.579,38.067
+Urbain,1749,Communication,2.56,30.303,28.194,32.498
+Urbain,1749,Clientèle,2.575,31.447,29.313,33.661
+Urbain,1749,Commandes,2.376,25.958,23.957,28.063
+Urbain,1749,Gestion,2.146,20.64,18.809,22.601
+Urbain,1749,Paiements,2.152,22.356,20.465,24.368
+Urbain,1749,Information,2.123,19.097,17.323,21.006
+Urbain,1749,Sécurité,2.44,29.96,27.859,32.149
+Urbain,1749,Livraison,2.23,22.47,20.575,24.485

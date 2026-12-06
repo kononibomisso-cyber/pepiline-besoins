@@ -1,0 +1,24 @@
+﻿contexte,niveau,n,besoin_prioritaire,pct,proba_bootstrap_rang1
+branche,B.1,319,Compétences,35.423,0.581
+branche,B.2,353,Compétences,35.127,0.651
+branche,B.3,358,Compétences,35.196,0.511
+branche,B.4,238,Compétences,36.975,0.802
+branche,B.5,303,Compétences,36.304,0.479
+branche,B.6,153,Connexion,33.987,0.293
+branche,B.7,218,Communication,36.697,0.451
+branche,B.8,116,Connexion,38.793,0.517
+zone,Centre,245,Compétences,32.653,0.397
+zone,Centre-Ouest,245,Compétences,37.551,0.647
+zone,Est,82,Clientèle,41.463,0.705
+zone,Nord,175,Compétences,37.143,0.449
+zone,Ouest,340,Communication,33.235,0.449
+zone,Sud-Abidjan,971,Connexion,38.929,0.852
+milieu,Les deux,13,Compétences,46.154,0.385
+milieu,Rural,296,Connexion,32.095,0.337
+milieu,Urbain,1749,Compétences,35.792,0.988
+genre,Femme,634,Compétences,37.224,0.926
+genre,Homme,1424,Compétences,34.27,0.796
+formel,En cours,252,Compétences,35.714,0.593
+formel,Ne sait pas / préfère ne pas répondre,195,Compétences,33.846,0.413
+formel,Non,1096,Compétences,34.763,0.733
+formel,Oui,515,Compétences,36.311,0.78

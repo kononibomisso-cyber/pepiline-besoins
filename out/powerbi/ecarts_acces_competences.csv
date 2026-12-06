@@ -1,0 +1,6 @@
+﻿ecart,n_base,n,pct,ic95_bas,ic95_haut,note
+"Équipés (smartphone, ordinateur ou tablette) mais peu ou pas à l'aise",1811,536,29.6,27.5,31.7,base : équipés ayant évalué leur aisance
+Internet au moins plusieurs fois par semaine mais peu ou pas à l'aise,1353,368,27.2,24.9,29.6,base : utilisateurs fréquents
+"Utilisateurs d'au moins un outil, peu satisfaits en sécurité",1858,1162,62.5,60.3,64.7,satisfaction 1-2 sur 5
+"Utilisateurs d'au moins un outil, peu satisfaits en gestion",1847,1114,60.3,58.1,62.5,satisfaction 1-2 sur 5
+Utilisateurs d'au moins un outil souhaitant un accompagnement,1976,1433,72.5,70.5,74.4,base : utilisateurs d'au moins un outil
